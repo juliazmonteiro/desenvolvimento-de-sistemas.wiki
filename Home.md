@@ -1,3 +1,7 @@
+
+
+
+
 1. Oportunidade
 No software comercial, programas são criados para o controle de estoque e vendas, por exemplo. Criaremos um programa que cuide desses quesitos, permitindo otimizar os volumes de compras.
 
