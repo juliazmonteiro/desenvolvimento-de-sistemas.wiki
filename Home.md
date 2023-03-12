@@ -15,6 +15,7 @@ Faremos a integração do setor de compras, produção e vendas para que assim t
 Com o nosso software, queremos atender empresas (com produtos físicos ou virtuais) que ainda não migraram o seu controle de estoque para o meio virtual e ajudar aquelas que possuem dificuldades  em manuseá-lo.
 
 5.Qualidades e riscos
+
 Qualidades:
 
 - Integração de setores;
