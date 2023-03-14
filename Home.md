@@ -42,7 +42,7 @@ Descrição do caso de uso de forma resumida;
 - Avaliar a demanda de cada produto: O software avalia a quantidade dos consumidores que querem o produto e estão dispostos a comprar determinado bem, ou seja, a demanda é determinado pelos consumidores.
 
 - Repor estoque: E por último, o controle do que deve ser reposto em estoque. Favorecendo um fluxo produtivo mais econômico, rápido e mais preciso.
-
+![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/6bae1103e5e9fc3db526ec18134108783aa2264f/estoker.jpeg)
 
 
 https://www.canva.com/design/DAFbCPmvC0M/W_TdtghG8SL4xnai3tW7Xw/view?utm_content=DAFbCPmvC0M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
