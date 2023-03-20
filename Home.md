@@ -43,8 +43,9 @@ Descrição do caso de uso de forma resumida;
 
 - Repor estoque: E por último, o controle do que deve ser reposto em estoque. Favorecendo um fluxo produtivo mais econômico, rápido e mais preciso.
 
-DIAGRAMA DO CASO DE USO: 
 
+
+DIAGRAMA DO CASO DE USO: 
 ![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/estoker(2).jpeg)
 
 
