@@ -45,7 +45,7 @@ Descrição do caso de uso de forma resumida;
 
 
 
-DIAGRAMA DO CASO DE USO: 
+DIAGRAMA DE CASO DE USO: 
 ![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/estoker(2).jpeg)
 
 
