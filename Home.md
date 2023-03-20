@@ -49,4 +49,7 @@ DIAGRAMA DE CASO DE USO:
 ![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/estoker(2).jpeg)
 
 
+![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/caso_de_uso%5B1%5D.pdf)
+
+
 https://www.canva.com/design/DAFbCPmvC0M/W_TdtghG8SL4xnai3tW7Xw/view?utm_content=DAFbCPmvC0M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
