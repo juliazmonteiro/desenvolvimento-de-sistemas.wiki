@@ -64,7 +64,7 @@ DIAGRAMA DE CLASSE DE DOMÍNIO:
 
 DIAGRAMA DE SEQUÊNCIA INICIAL:
 
-
+![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/diagramasequencia.jpg)
 
 
 
