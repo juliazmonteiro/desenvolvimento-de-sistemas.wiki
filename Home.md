@@ -73,6 +73,7 @@ DIAGRAMA DE SEQUÊNCIA INICIAL:
 
 
 DIAGRAMA DE SEQUÊNCIA DETALHADO:
+
 ![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/2023-05-24%20(5).png)
 
 
