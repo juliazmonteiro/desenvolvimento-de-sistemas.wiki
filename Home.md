@@ -72,5 +72,11 @@ DIAGRAMA DE SEQUÊNCIA INICIAL:
 
 
 
+DIAGRAMA DE SEQUÊNCIA DETALHADO:
+![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/2023-05-24%20(5).png)
+
+
+
+
 
 https://www.canva.com/design/DAFbCPmvC0M/W_TdtghG8SL4xnai3tW7Xw/view?utm_content=DAFbCPmvC0M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
