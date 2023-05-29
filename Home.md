@@ -46,6 +46,7 @@ Descrição do caso de uso de forma resumida;
 
 
 DIAGRAMA DE CASO DE USO: 
+
 ![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/estoker(2).jpeg)
 
 
@@ -76,6 +77,11 @@ DIAGRAMA DE SEQUÊNCIA DETALHADO:
 
 ![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/2023-05-24%20(5).png)
 
+
+
+DIAGRAMA DE CLASSE DE PROJETO:
+
+![](https://github.com/juliazmonteiro/desenvolvimento-de-sistemas/blob/main/diagrama%20de%20classe%20de%20projeto.jpg)
 
 
 
